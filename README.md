@@ -50,7 +50,7 @@ IntellMeet is engineered to demonstrate three distinct phases of architectural c
 
 ## 🗂️ Project Structure
 ```text
-ai-meeting-platform-team6/
+ai-meeting-platform
 ├── client/              # React frontend (Vercel)
 │   ├── src/
 │   │   ├── components/  # Layout, Navbar, Alerts
